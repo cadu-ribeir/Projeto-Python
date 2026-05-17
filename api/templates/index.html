@@ -1,0 +1,105 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcolate - Menu Principal</title>
+
+    <link rel="stylesheet" href="{% static 'css/index.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            Showcolate<span>.</span>
+        </div>
+        <nav class="nav-links">
+            <a href="{% url 'home' %}" class="active">Início</a>
+            <a href="{% url 'cardapio' %}">Cardápio</a>
+            <a href="#sobre">Nossa História</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="btn-icon" aria-label="Buscar">🔍</button>
+            <a href="{% url 'carrinho' %}">
+            <button class="btn-icon" aria-label="Carrinho">🛒</button>
+            </a>
+            <a href="{% url 'login' %}" class="btn-login">Entrar</a>
+        </div>
+    </header>
+
+    <section class="hero" id="inicio">
+        <div class="hero-content">
+            <span class="subtitle">Artesanal & Apaixonante</span>
+            <h1>O verdadeiro sabor do chocolate premium</h1>
+            <p>Explore nossa selection exclusiva de bombons, barras artesanais, trufas intensas e sobremesas feitas com o mais puro cacau selecionado.</p>
+            <div class="hero-buttons">
+                <a href="{% url 'cardapio' %}" class="btn btn-primary">Ver Cardápio</a>
+                <a href="#sobre" class="btn btn-secondary">Conheça a Loja</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="categories" id="produtos">
+        <div class="section-title">
+            <h2>Nossas Especialidades</h2>
+            <p>Descubra o menu que preparamos para adoçar o seu dia</p>
+        </div>
+        
+        <div class="grid-categories">
+            <div class="card-category">
+                <div class="card-image bg-trufas">
+                    <span class="emoji-icon">🍬</span>
+                </div>
+                <div class="card-info">
+                    <h3>Trufas & Bombons</h3>
+                    <p>Recheios cremosos com texturas que derretem na boca.</p>
+                    <a href="#" class="card-link">Explorar →</a>
+                </div>
+            </div>
+
+            <div class="card-category">
+                <div class="card-image bg-barras">
+                    <span class="emoji-icon">🍫</span>
+                </div>
+                <div class="card-info">
+                    <h3>Barras Premium</h3>
+                    <p>Do chocolate ao leite mais cremoso ao intenso 85% cacau.</p>
+                    <a href="#" class="card-link">Explorar →</a>
+                </div>
+            </div>
+
+            <div class="card-category">
+                <div class="card-image bg-sobremesas">
+                    <span class="emoji-icon">🍰</span>
+                </div>
+                <div class="card-info">
+                    <h3>Sobremesas Finas</h3>
+                    <p>Tortas, mousses e bolos preparados por nossos mestres chocolatiers.</p>
+                    <a href="#" class="card-link">Explorar →</a>
+                </div>
+            </div>
+
+            <div class="card-category">
+                <div class="card-image bg-presentes">
+                    <span class="emoji-icon">🎁</span>
+                </div>
+                <div class="card-info">
+                    <h3>Presentes Especiais</h3>
+                    <p>Caixas sofisticadas e cestas personalizadas para surpreender.</p>
+                    <a href="#" class="card-link">Explorar →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; 2026 Showcolate. Todos os direitos reservados. Feito com ❤️ para apaixonados por doces.</p>
+    </footer>
+
+</body>
+</html>

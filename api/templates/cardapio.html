@@ -1,0 +1,69 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcolate - Nosso Cardápio</title>
+
+    <link rel="stylesheet" href="{% static 'css/cardapio.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:ital,wght@0,600;1,400&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header class="navbar">
+        <div class="logo">
+            Showcolate<span>.</span>
+        </div>
+        <nav class="nav-links">
+            <a href="{% url 'home' %}">Início</a>
+            <a href="{% url 'cardapio' %}" class="active">Cardápio</a>
+            <a href="#sobre">Nossa História</a>
+            <a href="#contato">Contato</a>
+        </nav>
+        <div class="nav-actions">
+            <button class="btn-icon" aria-label="Buscar">🔍</button>
+            <a href="{% url 'carrinho' %}">
+            <button class="btn-icon" aria-label="Carrinho">🛒</button>
+            </a>
+            <a href="{% url 'login' %}" class="btn-login">Entrar</a>
+        </div>
+    </header>
+
+    <section class="menu-header">
+        <h1>Nosso Cardápio</h1>
+        <p>Uma seleção artesanal feita com os melhores grãos de cacau para despertar seus sentidos.</p>
+    </section>
+
+    <div class="menu-filters">
+        <button class="filter-btn active">Todos</button>
+        <button class="filter-btn">Trufas</button>
+        <button class="filter-btn">Barras</button>
+        <button class="filter-btn">Sobremesas</button>
+        <button class="filter-btn">Cafés</button>
+    </div>
+
+    <main class="menu-container">
+        
+        <section class="menu-section">
+            <h2 class="category-title">Trufas & Bombons</h2>
+            <div class="products-grid">
+                </div>
+        </section>
+
+        <section class="menu-section">
+            <h2 class="category-title">Barras Artesanais</h2>
+            <div class="products-grid">
+                </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2026 Showcolate. Todos os direitos reservados. Feito com ❤️ para apaixonados por doces.</p>
+    </footer>
+
+</body>
+</html>

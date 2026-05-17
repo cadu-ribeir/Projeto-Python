@@ -1,0 +1,55 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Showcolate - Criar Conta</title>
+    <link rel="stylesheet" href="{% static 'css/cadastro.css' %}">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="register-container">
+        <a href="{% url 'home' %}" class="close-button" aria-label="Fechar">&times;</a>
+
+        <div class="register-header">
+            <a href="{% url 'home' %}" class="register-logo">Showcolate<span>.</span></a>
+            <p>Crie sua conta para acompanhar seus pedidos e saborear nossas especialidades.</p>
+        </div>
+
+        <form method="POST" action="" class="register-form">
+            {% csrf_token %}
+            
+            <div class="input-group">
+                <label for="nome">Nome Completo</label>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+            </div>
+
+            <div class="input-group">
+                <label for="email">E-mail</label>
+                <input type="email" id="email" name="email" placeholder="seu@email.com" required>
+            </div>
+
+            <div class="input-group">
+                <label for="password">Senha</label>
+                <input type="password" id="password" name="password" placeholder="Crie uma senha forte" required>
+            </div>
+
+            <div class="input-group">
+                <label for="confirm-password">Confirmar Senha</label>
+                <input type="password" id="confirm-password" name="confirm-password" placeholder="Digite a senha novamente" required>
+            </div>
+
+            <button type="submit" class="btn-submit">Criar Conta</button>
+        </form>
+
+        <div class="register-footer">
+            <p>Já possui uma conta? <a href="{% url 'login' %}" class="login-link">Faça Login</a></p>
+        </div>
+    </div>
+
+</body>
+</html>

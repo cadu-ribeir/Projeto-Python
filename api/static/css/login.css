@@ -1,0 +1,179 @@
+/* Reset de Estilos Base */
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --primary-color: #4a2c2a;      /* Marrom Chocolate Escuro */
+    --secondary-color: #7c5243;    /* Marrom Quente */
+    --accent-color: #d4a373;       /* Dourado / Caramelo */
+    --light-bg: #fdfaf6;           /* Creme Claro Suave */
+    --white: #ffffff;
+    --text-dark: #2b1716;          /* Quase preto com tom marrom */
+    --text-muted: #6e5d5b;
+    --font-heading: 'Playfair Display', Georgia, serif;
+    --font-body: 'Montserrat', sans-serif;
+    --transition: all 0.3s ease;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: #7c5243;/*var(--light-bg);*/
+    color: var(--text-dark);
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+/* Caixa de Login */
+.login-container {
+    background-color: var(--white);
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 10px 30px rgba(74, 44, 42, 0.08);
+    position: relative;
+}
+
+/* Botão Fechar (Voltar) */
+.close-button {
+    position: absolute;
+    top: 20px;
+    right: 25px;
+    font-size: 28px;
+    text-decoration: none;
+    color: var(--text-muted);
+    transition: var(--transition);
+    line-height: 1;
+}
+
+.close-button:hover {
+    color: var(--primary-color);
+    transform: scale(1.1);
+}
+
+/* Cabeçalho do Login */
+.login-header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.login-logo {
+    font-family: var(--font-heading);
+    font-size: 32px;
+    font-weight: 700;
+    color: var(--primary-color);
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 10px;
+}
+
+.login-logo span {
+    color: var(--accent-color);
+}
+
+.login-header p {
+    font-size: 14px;
+    color: var(--text-muted);
+    line-height: 1.5;
+}
+
+/* Formulário e Inputs */
+.login-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--primary-color);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.label-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 16px;
+    border: 1px solid rgba(74, 44, 42, 0.15);
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-size: 14px;
+    color: var(--text-dark);
+    background-color: var(--light-bg);
+    transition: var(--transition);
+}
+
+/* Estado de seleção do campo */
+.input-group input:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    background-color: var(--white);
+    box-shadow: 0 0 0 3px rgba(212, 163, 115, 0.15);
+}
+
+/* Links secundários */
+.forgot-password, .register-link {
+    font-size: 13px;
+    color: var(--secondary-color);
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.forgot-password:hover, .register-link:hover {
+    color: var(--accent-color);
+}
+
+/* Botão de Envio (Padrão Sólido Caramelo do Hero) */
+.btn-submit {
+    background-color: var(--accent-color);
+    border: none;
+    color: var(--primary-color);
+    padding: 14px;
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-weight: 600;
+    font-size: 14px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    cursor: pointer;
+    margin-top: 10px;
+    transition: var(--transition);
+}
+
+.btn-submit:hover {
+    background-color: #c59262;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(212, 163, 115, 0.3);
+}
+
+.btn-submit:active {
+    transform: translateY(0);
+}
+
+/* Rodapé do Login */
+.login-footer {
+    text-align: center;
+    margin-top: 30px;
+    font-size: 14px;
+    color: var(--text-muted);
+}
