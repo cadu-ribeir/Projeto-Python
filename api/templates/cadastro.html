@@ -25,7 +25,7 @@
             
             <div class="input-group">
                 <label for="nome">Nome Completo</label>
-                <input type="text" id="nome" name="nome" placeholder="Seu nome" required>
+                <input type="text" id="nome" name="nome" placeholder="Seu nome">
             </div>
 
             <div class="input-group">
@@ -40,16 +40,18 @@
 
             <div class="input-group">
                 <label for="confirm-password">Confirmar Senha</label>
-                <input type="password" id="confirm-password" name="confirm-password" placeholder="Digite a senha novamente" required>
+                <input type="password" id="confirmPassword" name="confirm-password" placeholder="Digite a senha novamente" required>
             </div>
 
-            <button type="submit" class="btn-submit">Criar Conta</button>
+            <button class="btn-submit">Criar Conta</button>
         </form>
 
         <div class="register-footer">
             <p>Já possui uma conta? <a href="{% url 'login' %}" class="login-link">Faça Login</a></p>
         </div>
     </div>
+
+    <script src="../static/js/cadastro.js"></script>
 
 </body>
 </html>

@@ -12,7 +12,7 @@ def login(request):
 def carrinho(request):
     return render(request, 'carrinho.html')
 
-def cadastro(request):
+def cadastro(request): 
     return render(request, 'cadastro.html')
 
 def esqueceusenha(request):
